@@ -1,0 +1,25 @@
+# Build output, editor settings and local caches
+/target/
+/.cache/
+/.arts/
+/.vscode/
+/NVIDIA Corporation/
+__pycache__/
+*.py[cod]
+
+# Only the two demo CSV files belong in version control.
+/data/*
+!/data/device.csv
+!/data/workorder.csv
+
+# Local coursework submissions and presentation files
+/*.zip
+/答辩材料/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx

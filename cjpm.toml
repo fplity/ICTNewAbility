@@ -1,0 +1,6 @@
+[package]
+cjc-version = "1.0.6"
+name = "ict_new_ability"
+description = "智慧校园设备运维管理分析系统"
+version = "0.1.0"
+output-type = "executable"
